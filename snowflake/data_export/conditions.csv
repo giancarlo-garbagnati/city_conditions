@@ -1,0 +1,241 @@
+CITY,OBSERVED_AT,TEMP_C,HUMIDITY_PCT,WIND_KPH,PM25,PM10,SOURCE_WEATHER,SOURCE_AIR
+San Diego,2025-09-22 04:30:00+00:00,28.0,57.0,32.4,17.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 04:30:00+00:00,21.0,69.0,43.2,14.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 04:30:00+00:00,23.0,69.0,28.8,13.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 04:30:00+00:00,18.0,75.0,25.2,5.0,7.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 04:30:00+00:00,28.0,57.0,32.4,17.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 04:30:00+00:00,21.0,69.0,43.2,14.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 04:30:00+00:00,23.0,69.0,28.8,13.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 04:30:00+00:00,18.0,75.0,25.2,5.0,7.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 05:00:00+00:00,30.0,48.0,7.2,17.0,19.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 05:00:00+00:00,23.0,65.0,39.6,14.0,17.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 05:00:00+00:00,24.0,64.0,32.4,14.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 05:00:00+00:00,18.0,73.0,25.2,6.0,8.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 08:00:00+00:00,23.0,70.0,43.2,15.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 08:00:00+00:00,19.0,85.0,90.0,13.0,17.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 08:00:00+00:00,21.0,75.0,46.8,14.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 08:00:00+00:00,17.0,75.0,21.6,6.0,8.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 11:00:00+00:00,20.0,86.0,46.8,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 11:00:00+00:00,16.0,81.0,7.2,12.0,15.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 11:00:00+00:00,17.0,82.0,7.2,15.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 11:00:00+00:00,16.0,73.0,18.0,8.0,10.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 14:00:00+00:00,20.0,95.0,46.8,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 14:00:00+00:00,15.0,89.0,25.2,11.0,14.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 14:00:00+00:00,16.0,76.0,25.2,15.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 14:00:00+00:00,13.0,78.0,36.0,9.0,11.0,open-meteo,open-meteo-air
+San Diego,2025-09-22 17:00:00+00:00,20.0,96.0,36.0,15.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-22 17:00:00+00:00,13.0,86.0,21.6,9.0,12.0,open-meteo,open-meteo-air
+San Leandro,2025-09-22 17:00:00+00:00,14.0,82.0,18.0,13.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-22 17:00:00+00:00,12.0,80.0,28.8,9.0,10.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 03:45:00+00:00,29.0,54.0,43.2,18.0,21.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 03:45:00+00:00,25.0,57.0,46.8,15.0,20.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 03:45:00+00:00,28.0,46.0,32.4,12.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 03:45:00+00:00,17.0,78.0,28.8,9.0,13.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 03:45:00+00:00,29.0,54.0,43.2,18.0,21.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 03:45:00+00:00,25.0,57.0,46.8,15.0,20.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 03:45:00+00:00,28.0,46.0,32.4,12.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 03:45:00+00:00,17.0,78.0,28.8,9.0,13.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 05:00:00+00:00,28.0,57.0,54.0,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 05:00:00+00:00,26.0,54.0,54.0,15.0,20.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 05:00:00+00:00,30.0,44.0,39.6,14.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 05:00:00+00:00,18.0,74.0,32.4,9.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 09:15:00+00:00,21.0,79.0,36.0,11.0,14.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 09:15:00+00:00,19.0,59.0,61.2,14.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 09:15:00+00:00,22.0,46.0,32.4,17.0,19.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 09:15:00+00:00,16.0,67.0,32.4,12.0,15.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 11:00:00+00:00,21.0,94.0,25.2,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 11:00:00+00:00,18.0,69.0,10.8,14.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 11:00:00+00:00,20.0,59.0,10.8,19.0,21.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 11:00:00+00:00,14.0,74.0,28.8,15.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 12:15:00+00:00,20.0,91.0,25.2,16.0,19.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 12:15:00+00:00,17.0,70.0,7.2,16.0,19.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 12:15:00+00:00,19.0,61.0,10.8,21.0,23.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 12:15:00+00:00,14.0,73.0,14.4,15.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 14:00:00+00:00,20.0,99.0,18.0,23.0,26.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 14:00:00+00:00,16.0,69.0,7.2,21.0,24.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 14:00:00+00:00,18.0,63.0,14.4,25.0,27.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 14:00:00+00:00,13.0,77.0,10.8,14.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-23 23:45:00+00:00,26.0,68.0,18.0,22.0,25.0,open-meteo,open-meteo-air
+San Francisco,2025-09-23 23:45:00+00:00,23.0,55.0,10.8,24.0,27.0,open-meteo,open-meteo-air
+San Leandro,2025-09-23 23:45:00+00:00,25.0,45.0,3.6,21.0,21.0,open-meteo,open-meteo-air
+Seattle,2025-09-23 23:45:00+00:00,15.0,81.0,25.2,21.0,22.0,open-meteo,open-meteo-air
+San Diego,2025-09-24 02:00:00+00:00,28.0,62.0,46.8,18.0,20.0,open-meteo,open-meteo-air
+San Francisco,2025-09-24 02:00:00+00:00,29.0,42.0,10.8,29.0,30.0,open-meteo,open-meteo-air
+San Leandro,2025-09-24 02:00:00+00:00,29.0,44.0,28.8,9.0,9.0,open-meteo,open-meteo-air
+Seattle,2025-09-24 02:00:00+00:00,18.0,76.0,28.8,19.0,20.0,open-meteo,open-meteo-air
+San Diego,2025-09-24 05:00:00+00:00,26.0,69.0,50.4,14.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-24 05:00:00+00:00,33.0,34.0,43.2,20.0,22.0,open-meteo,open-meteo-air
+San Leandro,2025-09-24 05:00:00+00:00,34.0,29.0,43.2,12.0,12.0,open-meteo,open-meteo-air
+Seattle,2025-09-24 05:00:00+00:00,21.0,61.0,39.6,15.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-24 08:00:00+00:00,23.0,78.0,36.0,13.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-24 08:00:00+00:00,27.0,36.0,82.8,16.0,19.0,open-meteo,open-meteo-air
+San Leandro,2025-09-24 08:00:00+00:00,30.0,36.0,50.4,13.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-24 08:00:00+00:00,19.0,71.0,25.2,9.0,10.0,open-meteo,open-meteo-air
+San Diego,2025-09-24 11:00:00+00:00,21.0,90.0,18.0,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-24 11:00:00+00:00,22.0,57.0,75.6,14.0,17.0,open-meteo,open-meteo-air
+San Leandro,2025-09-24 11:00:00+00:00,23.0,51.0,18.0,16.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-24 11:00:00+00:00,16.0,62.0,25.2,12.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-24 14:30:00+00:00,20.0,91.0,10.8,23.0,25.0,open-meteo,open-meteo-air
+San Francisco,2025-09-24 14:30:00+00:00,18.0,77.0,86.4,12.0,16.0,open-meteo,open-meteo-air
+San Leandro,2025-09-24 14:30:00+00:00,20.0,55.0,25.2,15.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-24 14:30:00+00:00,13.0,70.0,10.8,14.0,15.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 00:45:00+00:00,25.0,80.0,43.2,24.0,29.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 00:45:00+00:00,25.0,64.0,25.2,11.0,14.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 00:45:00+00:00,25.0,50.0,43.2,7.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 00:45:00+00:00,16.0,81.0,21.6,21.0,23.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 00:45:00+00:00,25.0,80.0,43.2,24.0,29.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 00:45:00+00:00,25.0,64.0,25.2,11.0,14.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 00:45:00+00:00,25.0,50.0,43.2,7.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 00:45:00+00:00,16.0,81.0,21.6,21.0,23.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 02:00:00+00:00,26.0,55.0,43.2,17.0,21.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 02:00:00+00:00,24.0,56.0,54.0,13.0,16.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 02:00:00+00:00,25.0,52.0,18.0,6.0,7.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 02:00:00+00:00,18.0,82.0,25.2,17.0,19.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 05:30:00+00:00,25.0,71.0,54.0,14.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 05:30:00+00:00,24.0,62.0,46.8,17.0,20.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 05:30:00+00:00,26.0,61.0,39.6,6.0,7.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 05:30:00+00:00,19.0,77.0,36.0,8.0,8.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 08:00:00+00:00,22.0,85.0,46.8,12.0,14.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 08:00:00+00:00,22.0,64.0,57.6,17.0,21.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 08:00:00+00:00,24.0,59.0,32.4,7.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 08:00:00+00:00,18.0,76.0,32.4,6.0,6.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 12:30:00+00:00,20.0,90.0,14.4,13.0,14.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 12:30:00+00:00,19.0,72.0,21.6,25.0,28.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 12:30:00+00:00,21.0,70.0,18.0,13.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 12:30:00+00:00,13.0,79.0,18.0,12.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 14:00:00+00:00,19.0,94.0,14.4,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 14:00:00+00:00,19.0,70.0,46.8,27.0,29.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 14:00:00+00:00,21.0,66.0,10.8,16.0,16.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 14:00:00+00:00,12.0,84.0,14.4,12.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-25 17:00:00+00:00,18.0,95.0,7.2,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-25 17:00:00+00:00,17.0,79.0,18.0,22.0,23.0,open-meteo,open-meteo-air
+San Leandro,2025-09-25 17:00:00+00:00,19.0,68.0,10.8,16.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-25 17:00:00+00:00,11.0,82.0,25.2,11.0,11.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 03:15:00+00:00,23.0,79.0,54.0,14.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 03:15:00+00:00,21.0,82.0,79.2,19.0,24.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 03:15:00+00:00,24.0,68.0,61.2,12.0,16.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 03:15:00+00:00,15.0,81.0,32.4,7.0,7.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 03:15:00+00:00,23.0,79.0,54.0,14.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 03:15:00+00:00,21.0,82.0,79.2,19.0,24.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 03:15:00+00:00,24.0,68.0,61.2,12.0,16.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 03:15:00+00:00,15.0,81.0,32.4,7.0,7.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 05:00:00+00:00,24.0,79.0,57.6,12.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 05:00:00+00:00,20.0,80.0,79.2,17.0,23.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 05:00:00+00:00,23.0,68.0,54.0,12.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 05:00:00+00:00,16.0,75.0,25.2,7.0,8.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 08:00:00+00:00,20.0,92.0,39.6,11.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 08:00:00+00:00,17.0,86.0,64.8,16.0,22.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 08:00:00+00:00,17.0,86.0,46.8,13.0,16.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 08:00:00+00:00,15.0,77.0,21.6,7.0,8.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 11:00:00+00:00,20.0,86.0,3.6,11.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 11:00:00+00:00,16.0,94.0,46.8,15.0,21.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 11:00:00+00:00,16.0,90.0,28.8,14.0,19.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 11:00:00+00:00,13.0,77.0,32.4,10.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 14:00:00+00:00,19.0,86.0,14.4,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 14:00:00+00:00,15.0,95.0,39.6,14.0,20.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 14:00:00+00:00,16.0,88.0,25.2,14.0,18.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 14:00:00+00:00,12.0,71.0,28.8,13.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-26 23:45:00+00:00,21.0,71.0,43.2,12.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-26 23:45:00+00:00,17.0,83.0,25.2,13.0,17.0,open-meteo,open-meteo-air
+San Leandro,2025-09-26 23:45:00+00:00,17.0,84.0,10.8,15.0,18.0,open-meteo,open-meteo-air
+Seattle,2025-09-26 23:45:00+00:00,12.0,87.0,39.6,13.0,15.0,open-meteo,open-meteo-air
+San Diego,2025-09-27 02:00:00+00:00,19.0,86.0,46.8,12.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-27 02:00:00+00:00,22.0,66.0,7.2,15.0,19.0,open-meteo,open-meteo-air
+San Leandro,2025-09-27 02:00:00+00:00,24.0,61.0,28.8,15.0,18.0,open-meteo,open-meteo-air
+Seattle,2025-09-27 02:00:00+00:00,16.0,76.0,32.4,10.0,14.0,open-meteo,open-meteo-air
+San Diego,2025-09-27 05:00:00+00:00,20.0,84.0,39.6,12.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-27 05:00:00+00:00,23.0,58.0,64.8,14.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-27 05:00:00+00:00,26.0,50.0,46.8,15.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-27 05:00:00+00:00,19.0,63.0,36.0,8.0,12.0,open-meteo,open-meteo-air
+San Diego,2025-09-27 12:15:00+00:00,18.0,89.0,21.6,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-27 12:15:00+00:00,16.0,80.0,46.8,15.0,21.0,open-meteo,open-meteo-air
+San Leandro,2025-09-27 12:15:00+00:00,17.0,73.0,7.2,19.0,21.0,open-meteo,open-meteo-air
+Seattle,2025-09-27 12:15:00+00:00,14.0,70.0,28.8,13.0,16.0,open-meteo,open-meteo-air
+San Diego,2025-09-27 12:15:00+00:00,18.0,89.0,21.6,14.0,16.0,open-meteo,open-meteo-air
+San Francisco,2025-09-27 12:15:00+00:00,16.0,80.0,46.8,15.0,21.0,open-meteo,open-meteo-air
+San Leandro,2025-09-27 12:15:00+00:00,17.0,73.0,7.2,19.0,21.0,open-meteo,open-meteo-air
+Seattle,2025-09-27 12:15:00+00:00,14.0,70.0,28.8,13.0,16.0,open-meteo,open-meteo-air
+San Diego,2025-09-27 14:00:00+00:00,18.0,89.0,25.2,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-27 14:00:00+00:00,15.0,85.0,46.8,15.0,22.0,open-meteo,open-meteo-air
+San Leandro,2025-09-27 14:00:00+00:00,16.0,82.0,21.6,18.0,21.0,open-meteo,open-meteo-air
+Seattle,2025-09-27 14:00:00+00:00,15.0,72.0,36.0,14.0,17.0,open-meteo,open-meteo-air
+San Diego,2025-09-28 12:00:00+00:00,19.0,78.0,18.0,20.0,24.0,open-meteo,open-meteo-air
+San Francisco,2025-09-28 12:00:00+00:00,16.0,86.0,75.6,12.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-28 12:00:00+00:00,17.0,87.0,43.2,11.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-28 12:00:00+00:00,14.0,84.0,7.2,13.0,13.0,open-meteo,open-meteo-air
+San Diego,2025-09-28 12:00:00+00:00,19.0,78.0,18.0,20.0,24.0,open-meteo,open-meteo-air
+San Francisco,2025-09-28 12:00:00+00:00,16.0,86.0,75.6,12.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-28 12:00:00+00:00,17.0,87.0,43.2,11.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-28 12:00:00+00:00,14.0,84.0,7.2,13.0,13.0,open-meteo,open-meteo-air
+San Diego,2025-09-28 14:00:00+00:00,19.0,86.0,14.4,25.0,28.0,open-meteo,open-meteo-air
+San Francisco,2025-09-28 14:00:00+00:00,16.0,87.0,54.0,13.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-28 14:00:00+00:00,17.0,87.0,25.2,11.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-28 14:00:00+00:00,13.0,90.0,18.0,11.0,11.0,open-meteo,open-meteo-air
+San Diego,2025-09-28 17:00:00+00:00,18.0,86.0,14.4,25.0,27.0,open-meteo,open-meteo-air
+San Francisco,2025-09-28 17:00:00+00:00,15.0,85.0,36.0,12.0,17.0,open-meteo,open-meteo-air
+San Leandro,2025-09-28 17:00:00+00:00,16.0,87.0,28.8,12.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-28 17:00:00+00:00,12.0,86.0,10.8,9.0,9.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 06:00:00+00:00,24.0,59.0,39.6,13.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 06:00:00+00:00,21.0,73.0,50.4,16.0,23.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 06:00:00+00:00,20.0,75.0,39.6,10.0,13.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 06:00:00+00:00,20.0,65.0,39.6,4.0,5.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 06:00:00+00:00,24.0,59.0,39.6,13.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 06:00:00+00:00,21.0,73.0,50.4,16.0,23.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 06:00:00+00:00,20.0,75.0,39.6,10.0,13.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 06:00:00+00:00,20.0,65.0,39.6,4.0,5.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 08:00:00+00:00,22.0,74.0,39.6,13.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 08:00:00+00:00,20.0,75.0,46.8,16.0,24.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 08:00:00+00:00,20.0,75.0,39.6,10.0,14.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 08:00:00+00:00,19.0,76.0,18.0,4.0,5.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 11:00:00+00:00,20.0,84.0,18.0,14.0,17.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 11:00:00+00:00,18.0,86.0,7.2,19.0,26.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 11:00:00+00:00,19.0,79.0,32.4,12.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 11:00:00+00:00,16.0,75.0,32.4,5.0,5.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 14:00:00+00:00,18.0,87.0,18.0,16.0,18.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 14:00:00+00:00,18.0,87.0,14.4,16.0,21.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 14:00:00+00:00,19.0,76.0,3.6,16.0,17.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 14:00:00+00:00,14.0,85.0,25.2,6.0,6.0,open-meteo,open-meteo-air
+San Diego,2025-09-29 17:00:00+00:00,19.0,83.0,14.4,19.0,21.0,open-meteo,open-meteo-air
+San Francisco,2025-09-29 17:00:00+00:00,17.0,89.0,36.0,13.0,18.0,open-meteo,open-meteo-air
+San Leandro,2025-09-29 17:00:00+00:00,18.0,84.0,43.2,13.0,15.0,open-meteo,open-meteo-air
+Seattle,2025-09-29 17:00:00+00:00,14.0,84.0,28.8,5.0,5.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 04:45:00+00:00,23.0,72.0,39.6,11.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 04:45:00+00:00,20.0,58.0,79.2,11.0,16.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 04:45:00+00:00,22.0,56.0,64.8,6.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 04:45:00+00:00,16.0,87.0,43.2,9.0,9.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 04:45:00+00:00,23.0,72.0,39.6,11.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 04:45:00+00:00,20.0,58.0,79.2,11.0,16.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 04:45:00+00:00,22.0,56.0,64.8,6.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 04:45:00+00:00,16.0,87.0,43.2,9.0,9.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 05:00:00+00:00,23.0,72.0,43.2,11.0,15.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 05:00:00+00:00,20.0,61.0,75.6,12.0,16.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 05:00:00+00:00,22.0,56.0,75.6,6.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 05:00:00+00:00,16.0,87.0,43.2,8.0,9.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 08:00:00+00:00,21.0,80.0,36.0,8.0,11.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 08:00:00+00:00,20.0,61.0,57.6,11.0,15.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 08:00:00+00:00,21.0,56.0,46.8,6.0,8.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 08:00:00+00:00,16.0,92.0,25.2,4.0,4.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 11:15:00+00:00,21.0,77.0,21.6,8.0,11.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 11:15:00+00:00,18.0,82.0,36.0,9.0,13.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 11:15:00+00:00,19.0,79.0,14.4,8.0,10.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 11:15:00+00:00,15.0,89.0,32.4,3.0,4.0,open-meteo,open-meteo-air
+San Diego,2025-09-30 14:00:00+00:00,20.0,76.0,28.8,9.0,10.0,open-meteo,open-meteo-air
+San Francisco,2025-09-30 14:00:00+00:00,17.0,87.0,18.0,9.0,13.0,open-meteo,open-meteo-air
+San Leandro,2025-09-30 14:00:00+00:00,19.0,73.0,25.2,8.0,10.0,open-meteo,open-meteo-air
+Seattle,2025-09-30 14:00:00+00:00,14.0,92.0,36.0,3.0,3.0,open-meteo,open-meteo-air
+San Diego,2025-10-01 00:00:00+00:00,22.0,68.0,25.2,9.0,10.0,open-meteo,open-meteo-air
+San Francisco,2025-10-01 00:00:00+00:00,19.0,80.0,61.2,7.0,9.0,open-meteo,open-meteo-air
+San Leandro,2025-10-01 00:00:00+00:00,20.0,71.0,46.8,5.0,6.0,open-meteo,open-meteo-air
+Seattle,2025-10-01 00:00:00+00:00,15.0,80.0,28.8,3.0,3.0,open-meteo,open-meteo-air
+San Diego,2025-10-01 00:00:00+00:00,22.0,68.0,25.2,9.0,10.0,open-meteo,open-meteo-air
+San Francisco,2025-10-01 00:00:00+00:00,19.0,80.0,61.2,7.0,9.0,open-meteo,open-meteo-air
+San Leandro,2025-10-01 00:00:00+00:00,20.0,71.0,46.8,5.0,6.0,open-meteo,open-meteo-air
+Seattle,2025-10-01 00:00:00+00:00,15.0,80.0,28.8,3.0,3.0,open-meteo,open-meteo-air
+San Diego,2025-10-01 02:00:00+00:00,23.0,62.0,43.2,8.0,10.0,open-meteo,open-meteo-air
+San Francisco,2025-10-01 02:00:00+00:00,21.0,70.0,82.8,6.0,8.0,open-meteo,open-meteo-air
+San Leandro,2025-10-01 02:00:00+00:00,23.0,62.0,46.8,4.0,5.0,open-meteo,open-meteo-air
+Seattle,2025-10-01 02:00:00+00:00,17.0,74.0,28.8,3.0,4.0,open-meteo,open-meteo-air
+San Diego,2025-10-01 05:00:00+00:00,23.0,64.0,61.2,9.0,12.0,open-meteo,open-meteo-air
+San Francisco,2025-10-01 05:00:00+00:00,21.0,69.0,79.2,6.0,8.0,open-meteo,open-meteo-air
+San Leandro,2025-10-01 05:00:00+00:00,22.0,63.0,75.6,3.0,4.0,open-meteo,open-meteo-air
+Seattle,2025-10-01 05:00:00+00:00,19.0,50.0,46.8,3.0,4.0,open-meteo,open-meteo-air

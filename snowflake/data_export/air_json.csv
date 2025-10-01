@@ -1,0 +1,5209 @@
+CITY,COUNTRY,COLLECTED_AT,PAYLOAD
+San Francisco,US,2025-09-21 20:28:48.918000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.2,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.03743171691894531,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-21 20:28:50.173000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.1,
+    ""pm2_5"": 4.4,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.062346458435058594,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-21 20:28:50.909000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.2,
+    ""pm2_5"": 15.8,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.09167194366455078,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-21 20:28:52.540000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15,
+    ""pm2_5"": 13.1,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.04100799560546875,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-21 20:29:04.669000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.2,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.050187110900878906,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-21 20:29:05.066000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.1,
+    ""pm2_5"": 4.4,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.1125335693359375,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-21 20:29:05.442000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.2,
+    ""pm2_5"": 15.8,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.05936622619628906,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-21 20:29:05.806000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15,
+    ""pm2_5"": 13.1,
+    ""time"": ""2025-09-21T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.087738037109375,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-21 21:41:15.339000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.1,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.036835670471191406,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-21 21:41:15.713000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.7,
+    ""pm2_5"": 4.9,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05614757537841797,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-21 21:41:16.318000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.3,
+    ""pm2_5"": 16.8,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.03731250762939453,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-21 21:41:16.929000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.1,
+    ""pm2_5"": 13.3,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.045299530029296875,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-21 21:41:29.079000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.1,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09167194366455078,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-21 21:41:29.478000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.7,
+    ""pm2_5"": 4.9,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06747245788574219,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-21 21:41:29.927000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.3,
+    ""pm2_5"": 16.8,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.05316734313964844,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-21 21:41:30.326000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.1,
+    ""pm2_5"": 13.3,
+    ""time"": ""2025-09-21T21:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06842613220214844,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-21 22:00:35.065000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.3,
+    ""pm2_5"": 13.6,
+    ""time"": ""2025-09-21T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11599063873291016,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-21 22:00:36.952000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8,
+    ""pm2_5"": 6.1,
+    ""time"": ""2025-09-21T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.10335445404052734,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-21 22:00:37.456000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.7,
+    ""pm2_5"": 17.3,
+    ""time"": ""2025-09-21T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06031990051269531,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-21 22:00:38.184000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.1,
+    ""pm2_5"": 13.5,
+    ""time"": ""2025-09-21T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09393692016601562,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 01:00:32.860000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17,
+    ""pm2_5"": 12.9,
+    ""time"": ""2025-09-22T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0642538070678711,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 01:00:33.380000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 7.8,
+    ""pm2_5"": 6,
+    ""time"": ""2025-09-22T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.2073049545288086,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 01:00:34.164000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.9,
+    ""pm2_5"": 14.5,
+    ""time"": ""2025-09-22T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.15151500701904297,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 01:00:34.753000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.8,
+    ""pm2_5"": 13.7,
+    ""time"": ""2025-09-22T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.13208389282226562,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 04:00:45.334000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.4,
+    ""pm2_5"": 11.8,
+    ""time"": ""2025-09-22T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.080108642578125,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 04:00:45.927000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 10.2,
+    ""pm2_5"": 8.2,
+    ""time"": ""2025-09-22T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06985664367675781,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 04:00:46.491000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.6,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-22T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.13935565948486328,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 04:00:46.974000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.5,
+    ""pm2_5"": 14.6,
+    ""time"": ""2025-09-22T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07021427154541016,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 07:02:25.794000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.1,
+    ""pm2_5"": 10.7,
+    ""time"": ""2025-09-22T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06389617919921875,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 07:02:26.695000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 10.6,
+    ""pm2_5"": 8.6,
+    ""time"": ""2025-09-22T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.0845193862915039,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 07:02:31.821000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.6,
+    ""pm2_5"": 15.5,
+    ""time"": ""2025-09-22T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10967254638671875,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 07:02:32.577000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.5,
+    ""pm2_5"": 15.1,
+    ""time"": ""2025-09-22T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0661611557006836,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 10:00:31.494000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.8,
+    ""pm2_5"": 8.8,
+    ""time"": ""2025-09-22T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10538101196289062,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 10:00:32.413000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 10.4,
+    ""pm2_5"": 8.5,
+    ""time"": ""2025-09-22T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.09644031524658203,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 10:00:32.880000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.8,
+    ""pm2_5"": 14.6,
+    ""time"": ""2025-09-22T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.03886222839355469,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 10:00:33.922000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.8,
+    ""pm2_5"": 13.4,
+    ""time"": ""2025-09-22T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05137920379638672,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 20:52:25.256000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.3,
+    ""pm2_5"": 15.3,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07474422454833984,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 20:52:25.934000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 12.7,
+    ""pm2_5"": 9.4,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.11539459228515625,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 20:52:26.711000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21,
+    ""pm2_5"": 17.5,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10204315185546875,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 20:52:27.426000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.4,
+    ""pm2_5"": 12.4,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0909566879272461,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 20:52:55.775000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.3,
+    ""pm2_5"": 15.3,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07069110870361328,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 20:52:56.144000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 12.7,
+    ""pm2_5"": 9.4,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.052094459533691406,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 20:52:56.696000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21,
+    ""pm2_5"": 17.5,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.0680685043334961,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 20:52:57.068000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.4,
+    ""pm2_5"": 12.4,
+    ""time"": ""2025-09-22T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07653236389160156,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-22 22:00:35.109000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20,
+    ""pm2_5"": 15.2,
+    ""time"": ""2025-09-22T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07832050323486328,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-22 22:00:35.925000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 12,
+    ""pm2_5"": 8.8,
+    ""time"": ""2025-09-22T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.057816505432128906,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-22 22:00:36.987000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.8,
+    ""pm2_5"": 15.6,
+    ""time"": ""2025-09-22T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.125885009765625,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-22 22:00:37.622000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.2,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-22T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06711483001708984,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 02:28:32.656000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.7,
+    ""pm2_5"": 13.8,
+    ""time"": ""2025-09-23T02:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.04374980926513672,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 02:28:33.495000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.1,
+    ""pm2_5"": 12.3,
+    ""time"": ""2025-09-23T02:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.048279762268066406,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 02:28:34.103000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 13.6,
+    ""pm2_5"": 10.9,
+    ""time"": ""2025-09-23T02:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06365776062011719,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 02:28:37.840000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 19.2,
+    ""pm2_5"": 16.7,
+    ""time"": ""2025-09-23T02:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1361370086669922,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 04:05:16.806000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.9,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-23T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05447864532470703,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 04:05:17.390000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.2,
+    ""pm2_5"": 14.5,
+    ""time"": ""2025-09-23T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05233287811279297,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 04:05:18.020000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.2,
+    ""pm2_5"": 13.5,
+    ""time"": ""2025-09-23T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06365776062011719,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 04:05:18.604000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.7,
+    ""pm2_5"": 18.7,
+    ""time"": ""2025-09-23T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.057697296142578125,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 05:22:15.662000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.8,
+    ""pm2_5"": 15.5,
+    ""time"": ""2025-09-23T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06759166717529297,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 05:22:16.683000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.4,
+    ""pm2_5"": 14.6,
+    ""time"": ""2025-09-23T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.10001659393310547,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 05:22:17.956000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 19.3,
+    ""pm2_5"": 16.4,
+    ""time"": ""2025-09-23T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.051975250244140625,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 05:22:18.480000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 22.9,
+    ""pm2_5"": 20.8,
+    ""time"": ""2025-09-23T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.054955482482910156,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 07:00:32.608000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 23.5,
+    ""pm2_5"": 20.5,
+    ""time"": ""2025-09-23T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.04851818084716797,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 07:00:33.844000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.2,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-23T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.13506412506103516,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 07:00:34.361000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 25.8,
+    ""pm2_5"": 22.9,
+    ""time"": ""2025-09-23T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.07367134094238281,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 07:00:34.812000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 26.5,
+    ""pm2_5"": 24.9,
+    ""time"": ""2025-09-23T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0673532485961914,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 16:49:24.204000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 26.6,
+    ""pm2_5"": 24.2,
+    ""time"": ""2025-09-23T16:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06902217864990234,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 16:49:25.068000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 22.1,
+    ""pm2_5"": 21.2,
+    ""time"": ""2025-09-23T16:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.07283687591552734,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 16:49:26.046000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 24.9,
+    ""pm2_5"": 21.7,
+    ""time"": ""2025-09-23T16:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.11599063873291016,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 16:49:26.713000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21.3,
+    ""pm2_5"": 20.7,
+    ""time"": ""2025-09-23T16:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10538101196289062,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 19:00:29.900000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 29.9,
+    ""pm2_5"": 28.5,
+    ""time"": ""2025-09-23T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06985664367675781,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 19:00:31.087000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.4,
+    ""pm2_5"": 18.5,
+    ""time"": ""2025-09-23T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06198883056640625,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 19:00:32.003000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.2,
+    ""pm2_5"": 18.1,
+    ""time"": ""2025-09-23T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08857250213623047,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 19:00:32.399000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8.8,
+    ""pm2_5"": 8.6,
+    ""time"": ""2025-09-23T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08344650268554688,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-23 22:00:33.621000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21.8,
+    ""pm2_5"": 20.1,
+    ""time"": ""2025-09-23T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07927417755126953,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-23 22:00:34.482000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.9,
+    ""pm2_5"": 15.4,
+    ""time"": ""2025-09-23T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.04839897155761719,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-23 22:00:35.817000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.3,
+    ""pm2_5"": 13.7,
+    ""time"": ""2025-09-23T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.07319450378417969,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-23 22:00:37.226000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.8,
+    ""pm2_5"": 11.6,
+    ""time"": ""2025-09-23T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.057816505432128906,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 01:00:36.019000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.7,
+    ""pm2_5"": 16,
+    ""time"": ""2025-09-24T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1659393310546875,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 01:00:37.019000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 9.5,
+    ""pm2_5"": 9.1,
+    ""time"": ""2025-09-24T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.056743621826171875,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 01:00:37.687000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.4,
+    ""pm2_5"": 12.5,
+    ""time"": ""2025-09-24T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.05340576171875,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 01:00:38.921000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 13.6,
+    ""pm2_5"": 13.4,
+    ""time"": ""2025-09-24T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05233287811279297,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 04:00:31.736000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.7,
+    ""pm2_5"": 13.5,
+    ""time"": ""2025-09-24T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0553131103515625,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 04:00:33.004000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.9,
+    ""pm2_5"": 11.5,
+    ""time"": ""2025-09-24T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.07534027099609375,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 04:00:33.916000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.3,
+    ""pm2_5"": 15.7,
+    ""time"": ""2025-09-24T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10752677917480469,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 04:00:34.345000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.9,
+    ""pm2_5"": 16,
+    ""time"": ""2025-09-24T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.053763389587402344,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 07:32:29.545000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.7,
+    ""pm2_5"": 12.3,
+    ""time"": ""2025-09-24T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.03409385681152344,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 07:32:30.642000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.1,
+    ""pm2_5"": 14.1,
+    ""time"": ""2025-09-24T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05638599395751953,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 07:32:31.815000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 25,
+    ""pm2_5"": 22.6,
+    ""time"": ""2025-09-24T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.053048133850097656,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 07:32:32.607000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.9,
+    ""pm2_5"": 15.3,
+    ""time"": ""2025-09-24T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10836124420166016,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 17:49:59.910000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.2,
+    ""pm2_5"": 11.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06949901580810547,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 17:50:00.855000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 22.8,
+    ""pm2_5"": 21.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.13053417205810547,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 17:50:01.727000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 28.8,
+    ""pm2_5"": 23.6,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.14865398406982422,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 17:50:02.356000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8.3,
+    ""pm2_5"": 7.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09059906005859375,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 17:54:31.453000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.2,
+    ""pm2_5"": 11.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10383129119873047,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 17:54:32.836000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 22.8,
+    ""pm2_5"": 21.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06592273712158203,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 17:54:33.774000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 28.8,
+    ""pm2_5"": 23.6,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.3635883331298828,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 17:54:34.183000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8.3,
+    ""pm2_5"": 7.2,
+    ""time"": ""2025-09-24T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0749826431274414,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 19:00:36.592000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.9,
+    ""pm2_5"": 13.4,
+    ""time"": ""2025-09-24T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05793571472167969,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 19:00:37.573000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 19.4,
+    ""pm2_5"": 17.3,
+    ""time"": ""2025-09-24T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.13494491577148438,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 19:00:38.621000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.5,
+    ""pm2_5"": 17.1,
+    ""time"": ""2025-09-24T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.09000301361083984,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 19:00:39.766000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 7.3,
+    ""pm2_5"": 6.3,
+    ""time"": ""2025-09-24T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05424022674560547,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-24 22:45:06.210000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.3,
+    ""pm2_5"": 16.7,
+    ""time"": ""2025-09-24T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.03886222839355469,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-24 22:45:06.987000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8.4,
+    ""pm2_5"": 7.5,
+    ""time"": ""2025-09-24T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.1304149627685547,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-24 22:45:08.733000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.6,
+    ""pm2_5"": 13.8,
+    ""time"": ""2025-09-24T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.09357929229736328,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-24 22:45:10.470000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.9,
+    ""pm2_5"": 6.2,
+    ""time"": ""2025-09-24T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05125999450683594,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 01:00:31.729000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20.6,
+    ""pm2_5"": 17.2,
+    ""time"": ""2025-09-25T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.062465667724609375,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 01:00:32.587000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 6.3,
+    ""pm2_5"": 5.8,
+    ""time"": ""2025-09-25T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05459785461425781,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 01:00:33.344000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14,
+    ""pm2_5"": 11.7,
+    ""time"": ""2025-09-25T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08535385131835938,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 01:00:33.958000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8.1,
+    ""pm2_5"": 7.4,
+    ""time"": ""2025-09-25T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08940696716308594,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 05:44:25.643000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 28,
+    ""pm2_5"": 25.4,
+    ""time"": ""2025-09-25T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07796287536621094,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 05:44:26.341000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.8,
+    ""pm2_5"": 11.5,
+    ""time"": ""2025-09-25T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06127357482910156,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 05:44:27.248000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.3,
+    ""pm2_5"": 12.6,
+    ""time"": ""2025-09-25T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.05924701690673828,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 05:44:27.618000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 13.6,
+    ""pm2_5"": 13.2,
+    ""time"": ""2025-09-25T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.057697296142578125,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 07:01:35.968000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 28.5,
+    ""pm2_5"": 27.2,
+    ""time"": ""2025-09-25T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11336803436279297,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 07:01:36.667000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 12,
+    ""pm2_5"": 11.6,
+    ""time"": ""2025-09-25T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06592273712158203,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 07:01:37.865000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.6,
+    ""pm2_5"": 13.9,
+    ""time"": ""2025-09-25T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.0762939453125,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 07:01:38.784000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16,
+    ""pm2_5"": 15.6,
+    ""time"": ""2025-09-25T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.061511993408203125,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 10:00:26.649000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 23.4,
+    ""pm2_5"": 21.6,
+    ""time"": ""2025-09-25T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07534027099609375,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 10:00:27.679000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.2,
+    ""pm2_5"": 10.6,
+    ""time"": ""2025-09-25T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.07808208465576172,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 10:00:28.992000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.3,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-25T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.15461444854736328,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 10:00:30.117000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.6,
+    ""pm2_5"": 16,
+    ""time"": ""2025-09-25T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07987022399902344,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 20:26:04.127000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 24.3,
+    ""pm2_5"": 18.5,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05793571472167969,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 20:26:04.692000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 7.2,
+    ""pm2_5"": 6.8,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.14197826385498047,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 20:26:05.803000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.9,
+    ""pm2_5"": 13.9,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.04684925079345703,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 20:26:06.728000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.5,
+    ""pm2_5"": 12.1,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07104873657226562,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 20:26:23.329000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 24.3,
+    ""pm2_5"": 18.5,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11658668518066406,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 20:26:24.483000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 7.2,
+    ""pm2_5"": 6.8,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06270408630371094,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 20:26:25.030000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.9,
+    ""pm2_5"": 13.9,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.0934600830078125,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 20:26:25.925000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.5,
+    ""pm2_5"": 12.1,
+    ""time"": ""2025-09-25T20:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.056862831115722656,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-25 22:00:45.359000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 22.5,
+    ""pm2_5"": 16.9,
+    ""time"": ""2025-09-25T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1087188720703125,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-25 22:00:46.736000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 7.5,
+    ""pm2_5"": 7,
+    ""time"": ""2025-09-25T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05519390106201172,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-25 22:00:47.199000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15.8,
+    ""pm2_5"": 12,
+    ""time"": ""2025-09-25T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.058531761169433594,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-25 22:00:48.140000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.9,
+    ""pm2_5"": 11.8,
+    ""time"": ""2025-09-25T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10466575622558594,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 01:00:42.350000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21.5,
+    ""pm2_5"": 15.9,
+    ""time"": ""2025-09-26T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.17178058624267578,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 01:00:43.547000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 8,
+    ""pm2_5"": 7.1,
+    ""time"": ""2025-09-26T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.11336803436279297,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 01:00:44.109000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 15,
+    ""pm2_5"": 11.3,
+    ""time"": ""2025-09-26T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.1589059829711914,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 01:00:44.894000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.4,
+    ""pm2_5"": 13,
+    ""time"": ""2025-09-26T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09167194366455078,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 04:00:49.408000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 21.3,
+    ""pm2_5"": 15,
+    ""time"": ""2025-09-26T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.051140785217285156,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 04:00:49.976000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 11.6,
+    ""pm2_5"": 9.6,
+    ""time"": ""2025-09-26T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06449222564697266,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 04:00:50.607000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 14.7,
+    ""pm2_5"": 11.1,
+    ""time"": ""2025-09-26T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.04780292510986328,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 04:00:52.395000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 18.5,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-26T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05805492401123047,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 07:00:39.415000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 20,
+    ""pm2_5"": 13.8,
+    ""time"": ""2025-09-26T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06508827209472656,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 07:00:40.231000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 16.6,
+    ""pm2_5"": 13,
+    ""time"": ""2025-09-26T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06890296936035156,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 07:00:40.919000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.8,
+    ""pm2_5"": 15.7,
+    ""time"": ""2025-09-26T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06198883056640625,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 07:00:41.748000+00:00,"{
+  ""current"": {
+    ""interval"": 3600,
+    ""pm10"": 17.5,
+    ""pm2_5"": 14.1,
+    ""time"": ""2025-09-26T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.26798248291015625,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 16:58:12.603000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17,
+    ""pm2_5"": 12.8,
+    ""time"": ""2025-09-26T16:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07987022399902344,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 16:58:13.847000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.2,
+    ""pm2_5"": 12.5,
+    ""time"": ""2025-09-26T16:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.08654594421386719,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 16:58:14.385000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 16.3,
+    ""pm2_5"": 12.3,
+    ""time"": ""2025-09-26T16:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10061264038085938,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 16:58:15.285000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.1,
+    ""pm2_5"": 14.8,
+    ""time"": ""2025-09-26T16:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1659393310546875,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 19:01:34.002000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.7,
+    ""pm2_5"": 14.8,
+    ""time"": ""2025-09-26T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.20968914031982422,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 19:01:34.640000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.6,
+    ""pm2_5"": 9.8,
+    ""time"": ""2025-09-26T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.12409687042236328,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 19:01:35.910000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.8,
+    ""pm2_5"": 11.7,
+    ""time"": ""2025-09-26T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08380413055419922,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 19:01:36.322000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.4,
+    ""pm2_5"": 14.9,
+    ""time"": ""2025-09-26T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.17786026000976562,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-26 22:00:31.377000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.2,
+    ""pm2_5"": 14.4,
+    ""time"": ""2025-09-26T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07975101470947266,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-26 22:00:32.655000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 12.3,
+    ""pm2_5"": 8.1,
+    ""time"": ""2025-09-26T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.14388561248779297,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-26 22:00:33.278000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 16.3,
+    ""pm2_5"": 12,
+    ""time"": ""2025-09-26T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.07009506225585938,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-26 22:00:34.326000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 16.9,
+    ""pm2_5"": 14.6,
+    ""time"": ""2025-09-26T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05817413330078125,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-27 05:25:08.710000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 21.2,
+    ""pm2_5"": 15.4,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08821487426757812,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-27 05:25:09.399000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.6,
+    ""pm2_5"": 13,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05447864532470703,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-27 05:25:10.576000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.8,
+    ""pm2_5"": 13.6,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08666515350341797,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-27 05:25:11.426000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 20.6,
+    ""pm2_5"": 18.6,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.035643577575683594,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-27 05:28:20.058000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 21.2,
+    ""pm2_5"": 15.4,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07581710815429688,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-27 05:28:21.235000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.6,
+    ""pm2_5"": 13,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.1157522201538086,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-27 05:28:21.881000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.8,
+    ""pm2_5"": 13.6,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06449222564697266,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-27 05:28:22.836000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 20.6,
+    ""pm2_5"": 18.6,
+    ""time"": ""2025-09-27T05:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09548664093017578,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-27 07:01:18.199000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 21.6,
+    ""pm2_5"": 15.4,
+    ""time"": ""2025-09-27T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0705718994140625,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-27 07:01:18.775000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 16.9,
+    ""pm2_5"": 14.3,
+    ""time"": ""2025-09-27T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.19347667694091797,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-27 07:01:19.719000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.2,
+    ""pm2_5"": 15.9,
+    ""time"": ""2025-09-27T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.04124641418457031,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-27 07:01:20.266000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 20.5,
+    ""pm2_5"": 18.3,
+    ""time"": ""2025-09-27T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09465217590332031,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 05:10:09.888000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.6,
+    ""pm2_5"": 12.3,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.13554096221923828,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 05:10:10.428000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.2,
+    ""pm2_5"": 12.6,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.057220458984375,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 05:10:11.258000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 23.7,
+    ""pm2_5"": 20.1,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06890296936035156,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 05:10:12.881000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.6,
+    ""pm2_5"": 10.9,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.048160552978515625,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 05:13:52.352000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.6,
+    ""pm2_5"": 12.3,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.057220458984375,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 05:13:52.900000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.2,
+    ""pm2_5"": 12.6,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.08106231689453125,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 05:13:53.698000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 23.7,
+    ""pm2_5"": 20.1,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.09131431579589844,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 05:13:54.169000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.6,
+    ""pm2_5"": 10.9,
+    ""time"": ""2025-09-28T05:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05626678466796875,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 07:00:30.511000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.2,
+    ""pm2_5"": 12.5,
+    ""time"": ""2025-09-28T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09381771087646484,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 07:00:34.390000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 11.2,
+    ""pm2_5"": 10.6,
+    ""time"": ""2025-09-28T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.08630752563476562,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 07:00:34.963000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 28.2,
+    ""pm2_5"": 25,
+    ""time"": ""2025-09-28T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.1386404037475586,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 07:00:35.816000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 14.2,
+    ""pm2_5"": 11.1,
+    ""time"": ""2025-09-28T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.059723854064941406,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 10:00:28.166000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.3,
+    ""pm2_5"": 11.9,
+    ""time"": ""2025-09-28T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.15664100646972656,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 10:00:29.040000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.1,
+    ""pm2_5"": 8.5,
+    ""time"": ""2025-09-28T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.08559226989746094,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 10:00:30.723000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 27.4,
+    ""pm2_5"": 25.3,
+    ""time"": ""2025-09-28T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08249282836914062,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 10:00:31.193000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.1,
+    ""pm2_5"": 11.8,
+    ""time"": ""2025-09-28T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07748603820800781,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 23:09:15.372000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 22.7,
+    ""pm2_5"": 16,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.04982948303222656,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 23:09:16.242000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.7,
+    ""pm2_5"": 4.3,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05459785461425781,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 23:09:17.115000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.3,
+    ""pm2_5"": 12.9,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.09632110595703125,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 23:09:17.537000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.1,
+    ""pm2_5"": 10,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05066394805908203,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-28 23:09:32.209000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 22.7,
+    ""pm2_5"": 16,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.055909156799316406,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-28 23:09:32.597000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.7,
+    ""pm2_5"": 4.3,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.08952617645263672,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-28 23:09:33.010000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.3,
+    ""pm2_5"": 12.9,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.07915496826171875,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-28 23:09:33.416000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.1,
+    ""pm2_5"": 10,
+    ""time"": ""2025-09-28T23:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11217594146728516,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 01:00:30.792000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 23.5,
+    ""pm2_5"": 16.4,
+    ""time"": ""2025-09-29T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.10323524475097656,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 01:00:31.783000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.5,
+    ""pm2_5"": 4.2,
+    ""time"": ""2025-09-29T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.13136863708496094,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 01:00:32.482000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.2,
+    ""pm2_5"": 12.7,
+    ""time"": ""2025-09-29T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08797645568847656,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 01:00:33.419000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13.7,
+    ""pm2_5"": 10.3,
+    ""time"": ""2025-09-29T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.13840198516845703,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 04:00:29.673000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 25.8,
+    ""pm2_5"": 19.1,
+    ""time"": ""2025-09-29T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.16224384307861328,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 04:00:30.823000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.4,
+    ""pm2_5"": 5.2,
+    ""time"": ""2025-09-29T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.13518333435058594,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 04:00:31.619000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 16.6,
+    ""pm2_5"": 13.9,
+    ""time"": ""2025-09-29T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.1480579376220703,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 04:00:32.286000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 14.5,
+    ""pm2_5"": 11.7,
+    ""time"": ""2025-09-29T04:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09441375732421875,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 07:00:54.838000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 20.6,
+    ""pm2_5"": 16.4,
+    ""time"": ""2025-09-29T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11360645294189453,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 07:00:55.783000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.7,
+    ""pm2_5"": 5.5,
+    ""time"": ""2025-09-29T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.1277923583984375,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 07:00:56.620000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.3,
+    ""pm2_5"": 16.2,
+    ""time"": ""2025-09-29T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.13494491577148438,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 07:00:57.122000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 17.3,
+    ""pm2_5"": 15.5,
+    ""time"": ""2025-09-29T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08404254913330078,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 10:00:26.569000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 18.1,
+    ""pm2_5"": 13.3,
+    ""time"": ""2025-09-29T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.16999244689941406,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 10:00:27.713000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.2,
+    ""pm2_5"": 4.7,
+    ""time"": ""2025-09-29T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.07104873657226562,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 10:00:30.467000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 21.3,
+    ""pm2_5"": 18.9,
+    ""time"": ""2025-09-29T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.17380714416503906,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 10:00:31.404000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 14.9,
+    ""pm2_5"": 12.5,
+    ""time"": ""2025-09-29T10:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08690357208251953,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 21:58:53.735000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.6,
+    ""pm2_5"": 11.3,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06103515625,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 21:58:54.573000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.2,
+    ""pm2_5"": 8.6,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.049948692321777344,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 21:58:55.666000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.1,
+    ""pm2_5"": 11.3,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10037422180175781,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 21:58:56.830000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 7.5,
+    ""pm2_5"": 6,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.05424022674560547,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 21:59:06.100000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.6,
+    ""pm2_5"": 11.3,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.11658668518066406,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 21:59:06.588000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.2,
+    ""pm2_5"": 8.6,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.0699758529663086,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 21:59:06.985000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.1,
+    ""pm2_5"": 11.3,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.08594989776611328,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 21:59:07.534000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 7.5,
+    ""pm2_5"": 6,
+    ""time"": ""2025-09-29T21:45""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0782012939453125,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-29 22:00:30.494000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.9,
+    ""pm2_5"": 11.5,
+    ""time"": ""2025-09-29T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.35774707794189453,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-29 22:00:31.458000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 8.8,
+    ""pm2_5"": 8.3,
+    ""time"": ""2025-09-29T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.133514404296875,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-29 22:00:32.009000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15,
+    ""pm2_5"": 11.2,
+    ""time"": ""2025-09-29T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.20647048950195312,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-29 22:00:32.528000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 7.8,
+    ""pm2_5"": 6.2,
+    ""time"": ""2025-09-29T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09238719940185547,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 01:00:31.650000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 15.1,
+    ""pm2_5"": 10.8,
+    ""time"": ""2025-09-30T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.17213821411132812,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 01:00:32.299000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.1,
+    ""pm2_5"": 4.1,
+    ""time"": ""2025-09-30T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06496906280517578,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 01:00:33.256000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 11.1,
+    ""pm2_5"": 8.3,
+    ""time"": ""2025-09-30T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.2065896987915039,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 01:00:34.276000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 8.2,
+    ""pm2_5"": 6.3,
+    ""time"": ""2025-09-30T01:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0749826431274414,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 04:17:37.472000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 13,
+    ""pm2_5"": 9.4,
+    ""time"": ""2025-09-30T04:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.09071826934814453,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 04:17:38.500000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 3.6,
+    ""pm2_5"": 3.4,
+    ""time"": ""2025-09-30T04:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.05424022674560547,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 04:17:39.241000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 11,
+    ""pm2_5"": 8.1,
+    ""time"": ""2025-09-30T04:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.0826120376586914,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 04:17:40.140000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.7,
+    ""pm2_5"": 7.6,
+    ""time"": ""2025-09-30T04:15""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1405477523803711,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 07:01:49.811000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 12.6,
+    ""pm2_5"": 9.2,
+    ""time"": ""2025-09-30T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.050067901611328125,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 07:01:50.857000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 2.8,
+    ""pm2_5"": 2.5,
+    ""time"": ""2025-09-30T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.06091594696044922,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 07:01:51.498000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 10.3,
+    ""pm2_5"": 8.6,
+    ""time"": ""2025-09-30T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.044345855712890625,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 07:01:52.417000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.5,
+    ""pm2_5"": 7.7,
+    ""time"": ""2025-09-30T07:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.0673532485961914,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 17:13:17.537000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 8.9,
+    ""pm2_5"": 7,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07164478302001953,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 17:13:18.013000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 3.2,
+    ""pm2_5"": 3,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.04744529724121094,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 17:13:18.913000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 10.2,
+    ""pm2_5"": 8.8,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.1804828643798828,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 17:13:19.493000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.9,
+    ""pm2_5"": 4.5,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06020069122314453,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 17:13:32.200000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 8.9,
+    ""pm2_5"": 7,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.1385211944580078,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 17:13:32.759000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 3.2,
+    ""pm2_5"": 3,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.052928924560546875,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 17:13:33.567000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 10.2,
+    ""pm2_5"": 8.8,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06282329559326172,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 17:13:34.314000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.9,
+    ""pm2_5"": 4.5,
+    ""time"": ""2025-09-30T17:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.08475780487060547,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 19:00:54.428000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 7.6,
+    ""pm2_5"": 5.6,
+    ""time"": ""2025-09-30T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.19991397857666016,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 19:00:55.220000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.1,
+    ""pm2_5"": 3.3,
+    ""time"": ""2025-09-30T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.09310245513916016,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 19:00:55.899000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 9.5,
+    ""pm2_5"": 8.1,
+    ""time"": ""2025-09-30T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.10323524475097656,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 19:00:56.491000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 5.2,
+    ""pm2_5"": 3.9,
+    ""time"": ""2025-09-30T19:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.3560781478881836,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Francisco,US,2025-09-30 22:00:39.312000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 8.4,
+    ""pm2_5"": 6.1,
+    ""time"": ""2025-09-30T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.06663799285888672,
+  ""latitude"": 37.800003,
+  ""longitude"": -122.399994,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+Seattle,US,2025-09-30 22:00:41.285000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 3.7,
+    ""pm2_5"": 2.8,
+    ""time"": ""2025-09-30T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 59,
+  ""generationtime_ms"": 0.1214742660522461,
+  ""latitude"": 47.600006,
+  ""longitude"": -122.3,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Diego,US,2025-09-30 22:00:42.085000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 12.1,
+    ""pm2_5"": 8.8,
+    ""time"": ""2025-09-30T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 20,
+  ""generationtime_ms"": 0.06437301635742188,
+  ""latitude"": 32.700005,
+  ""longitude"": -117.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"
+San Leandro,US,2025-09-30 22:00:44.026000+00:00,"{
+  ""current"": {
+    ""interval"": 900,
+    ""pm10"": 4.4,
+    ""pm2_5"": 3.4,
+    ""time"": ""2025-09-30T22:00""
+  },
+  ""current_units"": {
+    ""interval"": ""seconds"",
+    ""pm10"": ""μg/m³"",
+    ""pm2_5"": ""μg/m³"",
+    ""time"": ""iso8601""
+  },
+  ""elevation"": 18,
+  ""generationtime_ms"": 0.07927417755126953,
+  ""latitude"": 37.700005,
+  ""longitude"": -122.2,
+  ""timezone"": ""GMT"",
+  ""timezone_abbreviation"": ""GMT"",
+  ""utc_offset_seconds"": 0
+}"

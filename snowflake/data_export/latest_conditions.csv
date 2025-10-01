@@ -1,0 +1,5 @@
+CITY,OBSERVED_AT,TEMP_C,HUMIDITY_PCT,WIND_KPH,PM25,PM10,SOURCE_WEATHER,SOURCE_AIR
+San Diego,2025-10-01 05:00:00+00:00,23.0,64.0,61.2,9.0,12.0,open-meteo,open-meteo-air
+San Francisco,2025-10-01 05:00:00+00:00,21.0,69.0,79.2,6.0,8.0,open-meteo,open-meteo-air
+San Leandro,2025-10-01 05:00:00+00:00,22.0,63.0,75.6,3.0,4.0,open-meteo,open-meteo-air
+Seattle,2025-10-01 05:00:00+00:00,19.0,50.0,46.8,3.0,4.0,open-meteo,open-meteo-air

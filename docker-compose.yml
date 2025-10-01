@@ -1,0 +1,24 @@
+services:
+  airflow:
+    image: apache/airflow:2.9.3-python3.11
+    env_file:
+      - .env
+    environment:
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW__CORE__DEFAULT_TIMEZONE=America/Los_Angeles
+      - _PIP_ADDITIONAL_REQUIREMENTS=snowflake-connector-python==3.10.1 requests==2.32.3 pyyaml==6.0.2
+      - SNOWFLAKE_ACCOUNT=${SNOWFLAKE_ACCOUNT}
+      - SNOWFLAKE_USER=${SNOWFLAKE_USER}
+      - SNOWFLAKE_PASSWORD=${SNOWFLAKE_PASSWORD}
+      - SNOWFLAKE_ROLE=${SNOWFLAKE_ROLE:-ACCOUNTADMIN}
+      - SNOWFLAKE_WAREHOUSE=${SNOWFLAKE_WAREHOUSE:-WH_TINY}
+      - SNOWFLAKE_DATABASE=${SNOWFLAKE_DATABASE:-CITY_CONDITIONS}
+      - SNOWFLAKE_SCHEMA_RAW=${SNOWFLAKE_SCHEMA_RAW:-RAW}
+      - SNOWFLAKE_SCHEMA_ANALYTICS=${SNOWFLAKE_SCHEMA_ANALYTICS:-ANALYTICS}
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/include:/opt/airflow/include
+      - ./airflow/logs:/opt/airflow/logs
+      - ./airflow/plugins:/opt/airflow/plugins
+    command: bash -lc "airflow db init && airflow users create --username admin --password admin --firstname a --lastname a --role Admin --email a@a.com || true && airflow webserver & airflow scheduler"
+    ports: ["8080:8080"]
